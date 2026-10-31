@@ -1,0 +1,70 @@
+{
+   "people":[
+      {
+        "id":1,
+         "name":"John Doe",
+         "is_male":true,
+         "age":30,
+         "likes_color":[
+            "blue",
+            "green"
+         ],
+         "email":"john.doe@example.com"
+      },
+        {
+             "id":2,
+             "is_male":false,
+             "name":"Jane Smith",
+             "age":25,
+             "likes_color":[
+                "red",
+                "yellow"
+             ],
+             "email":"jane.smith@example.com"
+        },
+        {
+            "id":3,
+            "name":"Alice Johnson",
+            "is_male":false,
+            "age":30,
+            "likes_color":[
+                "purple",
+                "orange"
+            ],
+            "email":"alice.johnson@example.com"
+        },
+        {
+        "id":4,
+         "name":"Arthur Shelby",
+         "is_male":true,
+         "age":30,
+         "likes_color":[
+            "white",
+            "green"
+         ],
+         "email":"arthur.shelby@example.com"
+      },
+        {
+             "id":5,
+             "is_male":false,
+             "name":"Thomas Shelby",
+             "age":29,
+             "likes_color":[
+                "gray",
+                "black"
+             ],
+             "email":"thomas.shelby@example.com"
+        },
+        {
+            "id":6,
+            "name":"Kevin Johnson",
+            "is_male":true,
+            "age":23,
+            "likes_color":[
+                "purple",
+                "orange"
+            ],
+            "email":"kevin.johnson@example.com"
+         }
+   ]
+}
