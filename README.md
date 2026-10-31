@@ -33,3 +33,4 @@ Before starting Flutter, I completed a Dart programming course covering fundamen
 - [x] Lesson 10 - ListView, Card and ListTile
 - [x] Lesson 11 - SmartDialog and GestureDetector
 - [x] Lesson 12 - GridView Types
+- [x] Lesson 13 - JSON and FutureBuilder
